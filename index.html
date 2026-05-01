@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Адаптивний веб-застосунок - Практична робота No1</title>
+    <link rel="stylesheet" href="style3.css">
+</head>
+<body>
+    <!-- Checkbox для меню-бургера (Checkbox Hack) -->
+    <input type="checkbox" id="menu-toggle" class="menu-toggle-checkbox">
+    
+    <div class="page-grid">
+        <!-- Заголовок сторінки -->
+        <header class="page-header">
+            <div class="header-content">
+                <h1 class="logo">WebDesign Studio</h1>
+                
+                <!-- Кнопка меню-бургера -->
+                <label for="menu-toggle" class="hamburger-menu">
+                    <span class="hamburger-line"></span>
+                    <span class="hamburger-line"></span>
+                    <span class="hamburger-line"></span>
+                </label>
+
+                <!-- Навігаційне меню (Flexbox) -->
+                <nav class="navigation">
+                    <ul class="nav-list">
+                        <li><a href="#home" class="nav-link">Головна</a></li>
+                        <li><a href="#about" class="nav-link">Про нас</a></li>
+                        <li><a href="#catalog" class="nav-link">Каталог</a></li>
+                        <li><a href="#contacts" class="nav-link">Контакти</a></li>
+                    </ul>
+                </nav>
+            </div>
+        </header>
+
+        <!-- Основний контент (Grid-архітектура) -->
+        <main class="page-main" id="home">
+            <!-- Героїчна секція -->
+            <section class="hero-section">
+                <div class="hero-content">
+                    <h2>Сучасна верстка для вашого проекту</h2>
+                    <p>Адаптивний дизайн, який працює на всіх пристроях</p>
+                    <a href="#catalog" class="cta-button">Розпочати</a>
+                </div>
+            </section>
+
+            <!-- Основна сітка сторінки (макро-лейаут) -->
+            <div class="main-grid">
+                <!-- Основний контент -->
+                <article class="main-content">
+                    <section id="about" class="content-section">
+                        <h2>Про нас</h2>
+                        <p>
+                            Ми спеціалізуємося на створенні адаптивних веб-застосунків, які безупинно 
+                            працюють на смартфонах, планшетах та десктопах. Наш підхід базується на 
+                            принципах Mobile First та сучасних CSS-технологіях.
+                        </p>
+                    </section>
+
+                    <!-- Каталог товарів (Grid з auto-fit) -->
+                    <section id="catalog" class="content-section">
+                        <h2>Каталог послуг</h2>
+                        <div class="products-grid">
+                            <!-- Карточка 1 -->
+                            <article class="product-card">
+                                <h3>Веб-дизайн</h3>
+                                <p>Сучасний та функціональний дизайн для вашого веб-сайту</p>
+                                <span class="price">$500</span>
+                            </article>
+
+                            <!-- Карточка 2 -->
+                            <article class="product-card">
+                                <h3>HTML/CSS Верстка</h3>
+                                <p>Професійна верстка з використанням сучасних технологій</p>
+                                <span class="price">$700</span>
+                            </article>
+
+                            <!-- Карточка 3 -->
+                            <article class="product-card">
+                                <h3>JavaScript розробка</h3>
+                                <p>Інтерактивні функції та додатки для вашого сайту</p>
+                                <span class="price">$800</span>
+                            </article>
+
+                            <!-- Карточка 4 -->
+                            <article class="product-card">
+                                <h3>SEO оптимізація</h3>
+                                <p>Покращіть видимість вашого сайту в пошукових системах</p>
+                                <span class="price">$400</span>
+                            </article>
+
+                            <!-- Карточка 5 -->
+                            <article class="product-card">
+                                <h3>Мобільні додатки</h3>
+                                <p>Розробка адаптивних мобільних застосунків</p>
+                                <span class="price">$1200</span>
+                            </article>
+
+                            <!-- Карточка 6 -->
+                            <article class="product-card">
+                                <h3>Консультація</h3>
+                                <p>Професійна консультація щодо розвитку вашого проекту</p>
+                                <span class="price">$150</span>
+                            </article>
+                        </div>
+                    </section>
+                </article>
+
+                <!-- Сайдбар (на мобільних переходить під main) -->
+                <aside class="sidebar">
+                    <div class="sidebar-widget">
+                        <h3>Про компанію</h3>
+                        <p>Ми працюємо з 2020 року та маємо понад 100 успішних проектів.</p>
+                    </div>
+
+                    <div class="sidebar-widget">
+                        <h3>Свіжі новини</h3>
+                        <ul class="news-list">
+                            <li>Вихід CSS Grid 2.0 специфікації</li>
+                            <li>Нові можливості Flexbox в 2026</li>
+                            <li>Тренди адаптивного дизайну</li>
+                        </ul>
+                    </div>
+
+                    <div class="sidebar-widget">
+                        <h3>Контакти</h3>
+                        <p>📧 oleg.orel.maslov@gmail.com</p>
+                        <p>📱 +38(050) 194-25-82</p>
+                    </div>
+                </aside>
+            </div>
+        </main>
+
+        <!-- Футер (Flexbox для вирівнювання) -->
+        <footer class="page-footer" id="contacts">
+            <div class="footer-content">
+                <div class="footer-copyright">
+                    <p>&copy; 2026 WebDesign Studio. Усі права захищені.</p>
+                </div>
+                <div class="footer-social">
+                    <a href="https://facebook.com" class="social-icon" aria-label="Facebook" target="_blank">f</a>
+                    <a href="https://x.com" class="social-icon" aria-label="X" target="_blank">𝕏</a>
+                    <a href="https://youtube.com" class="social-icon" aria-label="YouTube" target="_blank">YT</a>
+                    <a href="https://tiktok.com" class="social-icon" aria-label="TikTok" target="_blank">TT</a>
+                </div>
+            </div>
+        </footer>
+    </div>
+
+    <!-- JavaScript для закриття меню при кліку на посилання -->
+    <script>
+        // Закриття меню при кліку на посилання
+        const navLinks = document.querySelectorAll('.nav-link');
+        const menuToggle = document.getElementById('menu-toggle');
+        
+        navLinks.forEach(link => {
+            link.addEventListener('click', () => {
+                menuToggle.checked = false;
+            });
+        });
+    </script>
+</body>
+</html>
